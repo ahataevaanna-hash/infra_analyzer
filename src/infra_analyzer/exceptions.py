@@ -2,18 +2,18 @@
 
 
 class EmptyDataError(Exception):
-    """Выбрасывается, если входной GeoDataFrame пуст."""
+    """Raised when an input GeoDataFrame is empty."""
 
     pass
 
 
 class CRSMismatchError(Exception):
-    """Выбрасывается, если CRS объектов и домов не совпадают."""
+    """Raised when CRS of objects and houses do not match."""
 
     pass
 
 
 class InvalidRadiusError(Exception):
-    """Выбрасывается, если радиус отрицательный или нулевой."""
+    """Raised when the radius is negative or zero."""
 
     pass
