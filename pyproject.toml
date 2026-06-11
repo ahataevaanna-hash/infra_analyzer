@@ -1,0 +1,18 @@
+[project]
+name = "infra-analyzer"
+version = "0.1.0"
+description = "Library for infrastructure accessibility analysis"
+authors = [
+    {name = "Anna Akhataeva", email = "ahataevaanna@gmail.com"}
+]
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+
+
+
