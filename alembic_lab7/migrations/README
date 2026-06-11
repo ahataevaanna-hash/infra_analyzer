@@ -1,0 +1,17 @@
+# Лабораторная работа №7: Alembic миграции для PostgreSQL/PostGIS
+
+## Цель
+Создать и применить миграции для базы данных PostgreSQL с расширением PostGIS. В результате должны быть созданы таблицы `territories` (с пространственным полем `geom`) и `territory_metrics`, а также добавлена колонка `description` через вторую миграцию.
+
+## Используемые технологии
+- Docker / Docker Compose (PostGIS)
+- Alembic
+- SQLAlchemy
+- GeoAlchemy2
+
+## Запуск миграций
+
+1. Запустите контейнер с PostGIS:
+   ```bash
+   cd urban_db
+   docker compose up -d
